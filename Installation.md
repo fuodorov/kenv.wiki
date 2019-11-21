@@ -1,5 +1,5 @@
 # Installation on a local computer
-## Installing KENV
+## Installing `kenv`
 The installation requires the [Python3](https://www.python.org/downloads/).
 * Install kenv
 
