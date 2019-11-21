@@ -5,11 +5,6 @@ Once installed (see [Installation](https://github.com/fuodorov/kenv/wiki/Install
 You can download examples of KENV notebooks below (which you can then modify to suit your needs):
 ### Tutorial
 
-* [Algorithm features](https://github.com/fuodorov/kenv/tree/master/notebooks/00_algorithm_features.ipynb)
-
-* [Theory](https://github.com/fuodorov/kenv/tree/master/notebooks/01_theory.ipynb)
-
-The theory of the Kapchinsky-Vladimir envelope equation is considered.
 * [Manual](https://github.com/fuodorov/kenv/tree/master/notebooks/02_manual.ipynb)
 
 The basic applications of the kenv are considered.
