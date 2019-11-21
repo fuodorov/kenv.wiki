@@ -6,7 +6,7 @@ Create accelerator element.
 ***
 > Parameters:
 
-* **z0** (float [m]) - element center on the z axis
+* **z0** (float) [m] - element center on the z axis
 
 * **max_field** (float) - element maximum field
 
