@@ -1,4 +1,6 @@
 # KENV documentation
+[![PyPI version](https://badge.fury.io/py/kenv.svg)](https://badge.fury.io/py/kenv)
+
 KENV (Kapchinscky ENVelope) is a solver for the Kapchinsky-Vladimirsky envelope equation. It is well suited for electron beam posting in an accelerator path with solenoidal and quadrupole focusing.
 
 The distinctive feature of canvases for finding the envelope in comparison with other programs (various PIC-codes) is its speed.
