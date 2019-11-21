@@ -1,12 +1,12 @@
 # [KENV documentation](https://github.com/fuodorov/kenv/wiki)
 * [Overview of the code](https://github.com/fuodorov/kenv/wiki/Overview-of-the-code)
-* * [KENV theory](https://github.com/fuodorov/kenv/wiki/KENV-theory)
-* * [KENV algorithm & features](https://github.com/fuodorov/kenv/wiki/KENV-algorithm-&-features)
+  * [KENV theory](https://github.com/fuodorov/kenv/wiki/KENV-theory)
+  * [KENV algorithm & features](https://github.com/fuodorov/kenv/wiki/KENV-algorithm-&-features)
 * [Installation](https://github.com/fuodorov/kenv/wiki/Installation)
 * [How to the run code](https://github.com/fuodorov/kenv/wiki/How-to-run-the-code)
 * [API reference](https://github.com/fuodorov/kenv/wiki/API-reference)
-* * The Beam class
-* * The Element class
-* * The Accelerator class
-* * The Simulation class
+  * The Beam class
+  * The Element class
+  * The Accelerator class
+  * The Simulation class
 * [Source code](https://github.com/fuodorov/kenv/wiki/Source-code)
