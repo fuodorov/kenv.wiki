@@ -1,8 +1,8 @@
 # How to run the code
-Once installed (see [Installation](https://github.com/fuodorov/kenv/wiki/Installation)), KENV is available as a Python module on your system. Simulation is setup by creating a Python script that imports and uses KENV’s functionalities.
+Once installed (see [Installation](https://github.com/fuodorov/kenv/wiki/Installation)), `kenv` is available as a Python module on your system. Simulation is setup by creating a Python script that imports and uses `kenv`’s functionalities.
 
 ## Notebooks examples
-You can download examples of KENV notebooks below (which you can then modify to suit your needs):
+You can download examples of `kenv` notebooks below (which you can then modify to suit your needs):
 ### Tutorial
 
 * [Manual](https://github.com/fuodorov/kenv/tree/master/notebooks/02_manual.ipynb)
