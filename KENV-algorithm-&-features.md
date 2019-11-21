@@ -1,1 +1,2 @@
 # KENV algorithm & features
+The algorithm and features is [here](https://github.com/fuodorov/kenv/blob/master/notebooks/00_algorithm_features.ipynb). Markdown in Github does not allow to display mathematical formulas. Sorry for the inconvenience.
