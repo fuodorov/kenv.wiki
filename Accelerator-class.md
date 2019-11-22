@@ -1,19 +1,19 @@
 # The Accelerator class
 Create an accelerator.
 
-`class` **kenv.Accelerator**`(start, stop, step)`
+`class` **kenv.Accelerator**`(z_start, z_stop, dz)`
 
 ***
 
 > Parameters:
 
-* **start** (float) [m] - accelerator start.
+* **z_start** (float) [m] - accelerator start.
 
-* **stop** (float) [m] - accelerator stop.
+* **z_stop** (float) [m] - accelerator stop.
 
-* **step** (float) [m] - accelerator step.
+* **dz** (float) [m] - accelerator step.
 
-* **parameter** or **z** (numpy.array, after compile) [m] - accelerator array along the longitudinal coordinate (z-axis).
+* **z** (numpy.array, after compile) [m] - accelerator array along the longitudinal coordinate (z-axis).
 
 * **Ez_beamline** (dict, after compile) - accelerating modules in the accelerator.
 
