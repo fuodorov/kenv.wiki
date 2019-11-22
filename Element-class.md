@@ -6,11 +6,11 @@ Create accelerator element.
 ***
 > Parameters:
 
-* **z0** (float) [m] - element center on the z axis
+* **z0** (float) [m] - element center on the z axis.
 
-* **max_field** (float) - element maximum field
+* **max_field** (float) - element maximum field.
 
-* **file_name** (string) - text file with field profile
+* **file_name** (string) - text file with field profile.
 
-* **name** (string) - element id 
+* **name** (string) - element id. 
 
