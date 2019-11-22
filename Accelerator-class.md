@@ -13,7 +13,7 @@ Create an accelerator.
 
 * **step** (float) [m] - accelerator step.
 
-* **z** (numpy.array, after compile) [m] - accelerator array along the longitudinal coordinate (z-axis).
+* **z** or **parameter**(numpy.array, after compile) [m] - accelerator array along the longitudinal coordinate (z-axis).
 
 * **Ez_beamline** (dict, after compile) - accelerating modules in the accelerator.
 
