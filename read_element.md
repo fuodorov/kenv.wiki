@@ -4,6 +4,8 @@ Reads and interpolates the field profile of an element / elements from a text fi
 
 `def` **kenv.read_elements**`(beamline, z)`
 
+In case of an empty beamline returns null functions.
+
 ***
 
 > Parameters:
@@ -11,7 +13,4 @@ Reads and interpolates the field profile of an element / elements from a text fi
 * **beamline** (dict) - dictionary of elements of the form `{'element id': kenv.Element(element_z0, element_max_field, element_file_name, element_id)}`.
 
 * **z** (numpy.arange) [m] - array of axis z.
-
-In case of an empty beamline returns null functions.
-
 
