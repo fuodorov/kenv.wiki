@@ -5,7 +5,7 @@ Once installed (see [Installation](https://github.com/fuodorov/kenv/wiki/Install
 You can download examples of `kenv` notebooks below (which you can then modify to suit your needs):
 ### Tutorial
 
-* [Manual](https://github.com/fuodorov/kenv/tree/master/notebooks/02_manual.ipynb)
+* [Tutorial](https://github.com/fuodorov/kenv/tree/master/notebooks/02_tutorial.ipynb)
 
 The basic applications of the kenv are considered.
 * [Interactiv basic plotting](https://github.com/fuodorov/kenv/tree/master/notebooks/03_interactiv_basic.ipynb)
@@ -20,8 +20,3 @@ Considered a graphical interface.
 * [Shifted centroid](https://github.com/fuodorov/kenv/tree/master/notebooks/06_shifted_centroid.ipynb)
 
 Simulation of a central particle with Astra.
-
-### Test
-* [Tracking beam test](https://github.com/fuodorov/kenv/tree/master/notebooks/0A_track_beam.ipynb)
-
-KENV vs Astra vs WARP vs SAM.
