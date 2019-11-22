@@ -12,5 +12,5 @@ In case of an empty beamline returns null functions.
 
 * **beamline** (dict) - dictionary of elements of the form `{'element id': kenv.Element(element_z0, element_max_field, element_file_name, element_id)}`.
 
-* **z** (numpy.arange) [m] - array of axis z.
+* **z** (numpy.array) [m] - array of axis z.
 
