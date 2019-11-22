@@ -26,31 +26,31 @@ By default creates a zero bunch.
 
 > Parameters:
 
-* **current** (float) [A] - initial beam current 
+* **current** (float) [A] - initial beam current. 
 
-* **energy** (float) [MeV] - initial beam energy 
+* **energy** (float) [MeV] - initial beam energy. 
 
-* **radius** (float) [m] - initial beam radius (if round beam)
+* **radius** (float) [m] - initial beam radius (if round beam).
 
-* **radius_x** (float) [m] - initial beam radius by coordinate x (if elliptical beam)
+* **radius_x** (float) [m] - initial beam radius by coordinate x (if elliptical beam).
 
-* **radius_y** (float) [m] - initial beam radius by coordinate y (if elliptical beam)
+* **radius_y** (float) [m] - initial beam radius by coordinate y (if elliptical beam).
 
-* **angular** (float) [rad] - initial beam angular (if round beam)
+* **angular** (float) [rad] - initial beam angular (if round beam).
 
-* **angular_x** (float) [rad] - initial beam angular by coordinate x (if elliptical beam)
+* **angular_x** (float) [rad] - initial beam angular by coordinate x (if elliptical beam).
 
-* **angular_y** (float) [rad] - initial beam angular by coordinate y (if elliptical beam)
+* **angular_y** (float) [rad] - initial beam angular by coordinate y (if elliptical beam).
 
-* **normalized_emittans** (float) [m*rad] - initial beam normalized_emittans (if round beam)
+* **normalized_emittans** (float) [m*rad] - initial beam normalized_emittans (if round beam).
 
-* **normalized_emittans_x** (float) [m*rad] - initial beam normalized_emittans by coordinate x (if elliptical beam)
+* **normalized_emittans_x** (float) [m*rad] - initial beam normalized_emittans by coordinate x (if elliptical beam).
 
-* **normalized_emittans_y** (float) [m*rad] - initial beam normalized_emittans by coordinate y (if elliptical beam)
+* **normalized_emittans_y** (float) [m*rad] - initial beam normalized_emittans by coordinate y (if elliptical beam).
 
-* **x** (float, optional) [m] - shifted centroid
+* **x** (float, optional) [m] - shifted centroid.
 
-* **y** (float, optional) [m] - shifted centroid
+* **y** (float, optional) [m] - shifted centroid.
      
-* **phase** (float, optional) [rad] - initial Larmor angle            
+* **phase** (float, optional) [rad] - initial Larmor angle.            
             
