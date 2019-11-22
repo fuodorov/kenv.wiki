@@ -61,5 +61,3 @@ Create an accelerator.
 * * **del_acc**`(name)` - delete accelerating module.
 
 * * **del_quad**`(name)` - delete quadrupole.
-
-Short methods are possible.
