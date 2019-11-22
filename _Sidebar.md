@@ -7,7 +7,7 @@
 * [API reference](https://github.com/fuodorov/kenv/wiki/API-reference)
   * [The Beam class](https://github.com/fuodorov/kenv/wiki/Beam-class)
   * [The Element class](https://github.com/fuodorov/kenv/wiki/Element-class)
-  * The read element function
+  * The Read element function
   * The Accelerator class
   * The Simulation class
 * [Source code](https://github.com/fuodorov/kenv/wiki/Source-code)
