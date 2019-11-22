@@ -20,7 +20,7 @@ Default creates a zero beam.
 
 Initializes the electron beam.
 
-By default creates a zero bunch.
+By default creates a zero beam.
 
 ***
 
