@@ -8,15 +8,15 @@ Default creates a zero beam.
                  radius=.0e0,
                  radius_x=.0e0,
                  radius_y=.0e0,
-                 angular=.0e0,
-                 angular_x=.0e0,
-                 angular_y=.0e0,
-                 normalized_emittans=.0e0,
-                 normalized_emittans_x=.0e0,
-                 normalized_emittans_y=.0e0,
+                 rp=.0e0,
+                 xp=.0e0,
+                 yp=.0e0,
+                 normalized_emittance=.0e0,
+                 normalized_emittance_x=.0e0,
+                 normalized_emittance_y=.0e0,
                  x=.0e0,
                  y=.0e0,
-                 phase=.0e0)`
+                 larmor_angle=.0e0)`
 
 Initializes the electron beam.
 
@@ -36,21 +36,21 @@ By default creates a zero beam.
 
 * **radius_y** (float) [m] - initial beam radius by coordinate y (if elliptical beam).
 
-* **angular** (float) [rad] - initial beam angular (if round beam).
+* **rp** (float) [rad] - initial beam angular (if round beam).
 
-* **angular_x** (float) [rad] - initial beam angular by coordinate x (if elliptical beam).
+* **xp** (float) [rad] - initial beam angular by coordinate x (if elliptical beam).
 
-* **angular_y** (float) [rad] - initial beam angular by coordinate y (if elliptical beam).
+* **yp** (float) [rad] - initial beam angular by coordinate y (if elliptical beam).
 
-* **normalized_emittans** (float) [m*rad] - initial beam normalized_emittans (if round beam).
+* **normalized_emittance** (float) [m*rad] - initial beam normalized_emittans (if round beam).
 
-* **normalized_emittans_x** (float) [m*rad] - initial beam normalized_emittans by coordinate x (if elliptical beam).
+* **normalized_emittance_x** (float) [m*rad] - initial beam normalized_emittans by coordinate x (if elliptical beam).
 
-* **normalized_emittans_y** (float) [m*rad] - initial beam normalized_emittans by coordinate y (if elliptical beam).
+* **normalized_emittance_y** (float) [m*rad] - initial beam normalized_emittans by coordinate y (if elliptical beam).
 
 * **x** (float, optional) [m] - shifted centroid.
 
 * **y** (float, optional) [m] - shifted centroid.
      
-* **phase** (float, optional) [rad] - initial Larmor angle.            
+* **larmor_angle** (float, optional) [rad] - initial Larmor angle.            
             
