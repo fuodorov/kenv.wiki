@@ -21,7 +21,7 @@ Initializes a simulation.
 
 * **centroid_y** (list, after track) [m] - y-axis trajectory shifted centroid.
 
-* **larmor_phase** (list, after track) [rad] - Larmor angle centroid.
+* **larmor_angle** (list, after track) [rad] - Larmor angle centroid.
 
 
 > Methods:
