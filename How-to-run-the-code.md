@@ -3,7 +3,6 @@ Once installed (see [Installation](https://github.com/fuodorov/kenv/wiki/Install
 
 ## Notebooks examples
 You can download examples of `kenv` notebooks below (which you can then modify to suit your needs):
-### Tutorial
 
 * [Tutorial](https://github.com/fuodorov/kenv/tree/master/notebooks/02_tutorial.ipynb)
 
