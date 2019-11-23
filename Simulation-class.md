@@ -13,6 +13,9 @@ Initializes a simulation.
 
 * **accelerator** (kenv.Accelerator) - accelerator.
 
+* **gamma** (func) - beam gamma factor in the accelerator.
+
+
 * **envelope_x** (list, after track) [m] - x-axis envelope beam.
 
 * **envelope_y** (list, after track) [m] - y-axis envelope beam.
