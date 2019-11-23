@@ -9,13 +9,15 @@ Default creates a zero beam.
                  radius_x=.0e0,
                  radius_y=.0e0,
                  rp=.0e0,
-                 xp=.0e0,
-                 yp=.0e0,
+                 radius_xp=.0e0,
+                 radius_yp=.0e0,
                  normalized_emittance=.0e0,
                  normalized_emittance_x=.0e0,
                  normalized_emittance_y=.0e0,
                  x=.0e0,
                  y=.0e0,
+                 xp=.0e0,
+                 yp=.0e0,
                  larmor_angle=.0e0)`
 
 Initializes the electron beam.
@@ -38,9 +40,9 @@ By default creates a zero beam.
 
 * **rp** (float) [rad] - initial beam angular (if round beam).
 
-* **xp** (float) [rad] - initial beam angular by coordinate x (if elliptical beam).
+* **radius_xp** (float) [rad] - initial beam angular by coordinate x (if elliptical beam).
 
-* **yp** (float) [rad] - initial beam angular by coordinate y (if elliptical beam).
+* **radius_yp** (float) [rad] - initial beam angular by coordinate y (if elliptical beam).
 
 * **normalized_emittance** (float) [m*rad] - initial beam normalized_emittans (if round beam).
 
@@ -51,6 +53,10 @@ By default creates a zero beam.
 * **x** (float, optional) [m] - shifted centroid.
 
 * **y** (float, optional) [m] - shifted centroid.
+
+* **xp** (float) [rad] - initial centroid angular by coordinate x.
+
+* **yp** (float) [rad] - initial centroid angular by coordinate y.
      
 * **larmor_angle** (float, optional) [rad] - initial Larmor angle.            
             
