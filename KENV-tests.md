@@ -10,6 +10,6 @@ KENV vs ASTRA (blue) vs Warp (red) vs SAM (black).
 
 * [Track centroid](https://github.com/fuodorov/kenv/blob/master/notebooks/0B_track_centroid.ipynb)
 
-KENV vs ASTRA.
+KENV vs ASTRA (---).
 
 ![png](https://github.com/fuodorov/kenv/blob/master/notebooks/output/demo/0B_track_centroid.png)
