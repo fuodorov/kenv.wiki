@@ -15,15 +15,15 @@ Initializes a simulation.
 
 * **gamma** (func, after track) - beam gamma factor in the accelerator.
 
-* **envelope_x** (list, after track) [m] - x-axis envelope beam.
+* **envelope_x** (func, after track) [m] - x-axis envelope beam.
 
-* **envelope_y** (list, after track) [m] - y-axis envelope beam.
+* **envelope_y** (func, after track) [m] - y-axis envelope beam.
 
-* **centroid_x** (list, after track) [m] - x-axis trajectory shifted centroid.
+* **centroid_x** (func, after track) [m] - x-axis trajectory shifted centroid.
 
-* **centroid_y** (list, after track) [m] - y-axis trajectory shifted centroid.
+* **centroid_y** (func, after track) [m] - y-axis trajectory shifted centroid.
 
-* **larmor_angle** (list, after track) [rad] - Larmor angle centroid.
+* **larmor_angle** (func, after track) [rad] - Larmor angle centroid.
 
 
 > Methods:
