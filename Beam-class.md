@@ -54,9 +54,9 @@ By default creates a zero beam.
 
 * **y** (float, optional) [m] - shifted centroid.
 
-* **xp** (float) [rad] - initial centroid angular by coordinate x.
+* **xp** (float, optional) [rad] - initial centroid angular by coordinate x.
 
-* **yp** (float) [rad] - initial centroid angular by coordinate y.
+* **yp** (float, optional) [rad] - initial centroid angular by coordinate y.
      
 * **larmor_angle** (float, optional) [rad] - initial Larmor angle.            
             
