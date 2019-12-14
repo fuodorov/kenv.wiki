@@ -19,3 +19,9 @@ Considered a graphical interface.
 * [Shifted centroid](https://github.com/fuodorov/kenv/tree/master/notebooks/06_shifted_centroid.ipynb)
 
 Simulation of a central particle with Astra.
+
+## GUI with PyQt
+
+You can download `kenv` gui.
+* [KENV GUI](https://github.com/fuodorov/kenv/tree/master/gui) 
+
