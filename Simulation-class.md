@@ -17,11 +17,19 @@ Initializes a simulation.
 
 * **envelope_x** (func, after track) [m] - x-axis envelope beam.
 
+* **envelope_xp** (func, after track) [rad] - x-axis envelope prime beam.
+
 * **envelope_y** (func, after track) [m] - y-axis envelope beam.
+
+* **envelope_yp** (func, after track) [rad] - y-axis envelope prime beam.
 
 * **centroid_x** (func, after track) [m] - x-axis trajectory shifted centroid.
 
+* **centroid_xp** (func, after track) [rad] - x-axis trajectory prime shifted centroid.
+
 * **centroid_y** (func, after track) [m] - y-axis trajectory shifted centroid.
+
+* **centroid_yp** (func, after track) [rad] - y-axis trajectory prime shifted centroid.
 
 * **larmor_angle** (func, after track) [rad] - Larmor angle centroid.
 
