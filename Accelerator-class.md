@@ -66,9 +66,9 @@ Create an accelerator.
 * **compile**`()` - builds an accelerator.
 
 > > Short methods are possible:
-* * **add_sol**`(name, z0, max_field, file_name)` - create a new solenoid.
+* * **add_sol**`(name, z0, max_field, file_name, x, xp, y, yp)` - create a new solenoid.
 
-* * **add_acc**`(name, z0, max_field, file_name)` - create a new accelerating module.
+* * **add_acc**`(name, z0, max_field, file_name, x, xp, y, yp)` - create a new accelerating module.
 
 * * **add_quad**`(name, z0, max_field, file_name)` - create a new quadrupole.
 
