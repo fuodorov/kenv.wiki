@@ -5,4 +5,6 @@ The installation requires the [Python3](https://www.python.org/downloads/).
 
 > `pip install kenv`
 
-We recommend using [Jupiter Notebook](https://jupyter.org/).
+We recommend using [Jupiter Notebook](https://jupyter.org/). 
+
+[Requirements specification](https://github.com/fuodorov/kenv/blob/master/requirements.txt).
