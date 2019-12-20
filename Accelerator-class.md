@@ -33,6 +33,14 @@ Create an accelerator.
 
 * **dGzdz** (function, after compile) [T/m^2] - field derivative Gz along the longitudinal coordinate (z-axis).
 
+* **Dx** (function, after compile) [m] - elements offset (x-axis).
+
+* **Dxp** (function, after compile) [rad] - elements rotation (around y-axis).
+
+* **Dy** (function, after compile) [m] - elements offset (y-axis).
+
+* **Dyp** (function, after compile) [rad] - elements rotation (around x-axis).
+
 > Methods:
 
 * **add_new_solenoid**`(name, z0, max_field, file_name, x, xp, y, yp)` - create a new solenoid.
