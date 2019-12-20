@@ -35,17 +35,25 @@ Create an accelerator.
 
 > Methods:
 
-* **add_new_solenoid**`(name, z0, max_field, file_name)` - create a new solenoid.
+* **add_new_solenoid**`(name, z0, max_field, file_name, x, xp, y, yp)` - create a new solenoid.
 
-* **add_new_accel**`(name, z0, max_field, file_name)` - create a new accelerating module.
+* **add_new_accel**`(name, z0, max_field, file_name, x, xp, y, yp)` - create a new accelerating module.
 
 * **add_new_quadrupole**`(name, z0, max_field, file_name)` - create a new quadrupole.
+
+* **add_new_corrector_x**`(name, z0, max_field, file_name)` - create a new corrector x-axis.
+
+* **add_new_corrector_y**`(name, z0, max_field, file_name)` - create a new corrector y-axis.
 
 * **delete_solenoid**`(name)` - delete solenoid.
 
 * **delete_accel**`(name)` - delete accelerating module.
 
 * **delete_quadrupole**`(name)` - delete quadrupole.
+
+* **delete_corrector_x**`(name)` - delete corrector x.
+
+* **delete_corrector_y**`(name)` - delete corrector y.
 
 * **compile**`()` - builds an accelerator.
 
@@ -56,8 +64,16 @@ Create an accelerator.
 
 * * **add_quad**`(name, z0, max_field, file_name)` - create a new quadrupole.
 
+* * **add_corr_x**`(name, z0, max_field, file_name)` - create a new corrector x-axis.
+
+* * **add_corr_y**`(name, z0, max_field, file_name)` - create a new corrector y-axis.
+
 * * **del_sol**`(name)` - delete solenoid.
 
 * * **del_acc**`(name)` - delete accelerating module.
 
 * * **del_quad**`(name)` - delete quadrupole.
+
+* * **del_corr_x**`(name)` - delete corrector x.
+
+* * **del_corr_y**`(name)` - delete corrector y.
