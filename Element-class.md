@@ -14,3 +14,11 @@ Create accelerator element.
 
 * **name** (string) - element id. 
 
+* **z_start** (float, after accelerator compile) [m] - start element. 
+
+* **z_stop** (float, after accelerator compile) [m] - stop element. 
+
+* **length** (float, after accelerator compile) [m] - length of element.
+
+
+
