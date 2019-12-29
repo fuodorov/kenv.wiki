@@ -2,7 +2,9 @@
 
 Reads and interpolates the field profile of an element / elements from a text file and returns the functions - the field and its derivative.
 
-`def` **kenv.read_elements**`(beamline, z)`
+`def` **kenv.read_fields**`(beamline, z)`
+
+`def` **kenv.read_offsets**`(beamline, z)`
 
 In case of an empty beamline returns null functions.
 
