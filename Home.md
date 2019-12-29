@@ -20,7 +20,7 @@ Then you can see the [Installation](https://github.com/fuodorov/kenv/wiki/Instal
 * [API reference](https://github.com/fuodorov/kenv/wiki/API-reference)
   * [The Beam class](https://github.com/fuodorov/kenv/wiki/Beam-class)
   * [The Element class](https://github.com/fuodorov/kenv/wiki/Element-class)
-  * [The Read element function](https://github.com/fuodorov/kenv/wiki/read_element)
+  * [The Read element functions](https://github.com/fuodorov/kenv/wiki/read_element)
   * [The Accelerator class](https://github.com/fuodorov/kenv/wiki/Accelerator-class)
   * [The KapchinskyEquations class](https://github.com/fuodorov/kenv/wiki/KapchinskyEquations-class)
   * [The Simulation class](https://github.com/fuodorov/kenv/wiki/Simulation-class)
